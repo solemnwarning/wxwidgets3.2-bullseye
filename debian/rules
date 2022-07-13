@@ -1,0 +1,26 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_autoreconf:
+
+override_dh_auto_configure:
+	dh_auto_configure -- \
+		--enable-repro-build
+
+override_dh_auto_install:
+	dh_auto_install
+	sed "s/@DEB_HOST_MULTIARCH@/$(DEB_HOST_MULTIARCH)/g" debian/libwxgtk3.2-dev.alternatives.in > debian/libwxgtk3.2-dev.alternatives
+	mv debian/tmp/usr/bin/wxrc-3.2 debian/tmp/usr/bin/wxrc
+
+override_dh_install:
+	dh_install
+	rm -f debian/libwxgtk3.2-0/usr/lib/*/libwx_gtk*media*.so.*
+	rm -f debian/libwxgtk3.2-0/usr/lib/*/libwx_gtk*webview*.so.*
+	rm -f debian/libwxgtk3.2-dev/usr/lib/*/libwx_gtk*media*.so
+	rm -f debian/libwxgtk3.2-dev/usr/lib/*/libwx_gtk*webview*.so
+
+override_dh_installdocs:
+	WX_SKIP_DOXYGEN_VERSION_CHECK=1	docs/doxygen/regen.sh html
+	dh_installdocs
