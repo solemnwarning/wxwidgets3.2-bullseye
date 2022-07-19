@@ -7,7 +7,6 @@ GUI toolkit-independent packages:
 ---------------------------------
 
 libwxbase3.2-<N>	      wxBase runtime shared libraries
-libwxbase3.2-dev	      extra files required for building wxBase apps
 
 wx-common		      common helper files and support applications.
 wx3.2-headers		      common header files for building wxWidgets apps
