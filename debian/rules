@@ -21,12 +21,12 @@ override_dh_install:
 	rm -f debian/libwxgtk3.2-dev/usr/lib/*/libwx_gtk*media*.so
 	rm -f debian/libwxgtk3.2-dev/usr/lib/*/libwx_gtk*webview*.so
 
-override_dh_installdocs:
+override_dh_installdocs-indep:
 	WX_SKIP_DOXYGEN_VERSION_CHECK=1	docs/doxygen/regen.sh html
 	dh_installdocs
 	find debian/wx3.2-doc \( -name '*.dot' -o -name '*.md5' \) -delete
 
-override_dh_installexamples:
+override_dh_installexamples-indep:
 	dh_installexamples
 
 	for f in `find debian/wx3.2-examples -name makefile.unx` ; do \
