@@ -4,8 +4,6 @@ Priority: optional
 Build-Depends-Indep: doxygen,
                      graphviz,
 Build-Depends: debhelper-compat (= 13),
-               dpkg-dev (>= 1.16.1~),
-               g++ (>= 4:5.2),
                gettext,
                libexpat1-dev,
                libgl1-mesa-dev | libgl-dev,
