@@ -71,6 +71,7 @@ Architecture: any
 Section: libdevel
 Depends: libgl1-mesa-dev | libgl-dev,
          libwxbase3.2-1 (= ${binary:Version}),
+         libwxgtk-gl3.2-1 (= ${binary:Version}),
          libwxgtk3.2-1 (= ${binary:Version}),
          wx-common,
          wx3.2-headers (= ${source:Version}),
@@ -89,6 +90,20 @@ Description: wxWidgets Cross-platform C++ GUI toolkit (GTK 3 development)
  to have Mesa or OpenGL installed too.
  .
  This package also provides the wx-config script.
+
+Package: libwxgtk-gl3.2-1
+Architecture: any
+Pre-Depends: ${misc:Pre-Depends},
+Depends: ${misc:Depends},
+         ${shlibs:Depends},
+Multi-Arch: same
+Description: wxWidgets Cross-platform C++ GUI toolkit (GTK 3 gl library runtime)
+ wxWidgets (formerly known as wxWindows) is a class library for C++ providing
+ GUI components and other facilities on several popular platforms (and some
+ unpopular ones as well).
+ .
+ This package provides the media shared libraries needed to run programs linked
+ against libwx_gtk3u_gl.
 
 Package: libwxgtk-media3.2-1
 Architecture: any
