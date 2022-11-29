@@ -27,12 +27,14 @@ Vcs-Browser: https://salsa.debian.org/freewx-team/wxwidgets3.2
 Homepage: https://www.wxwidgets.org/
 Rules-Requires-Root: no
 
-Package: libwxbase3.2-0
+Package: libwxbase3.2-1
 Architecture: any
 Pre-Depends: ${misc:Pre-Depends},
 Depends: ${misc:Depends},
          ${shlibs:Depends},
 Multi-Arch: same
+Breaks: libwxbase3.2-0
+Replaces: libwxbase3.2-0
 Description: wxBase library (runtime) - non-GUI support classes of wxWidgets toolkit
  wxBase is a collection of C++ classes providing basic data structures
  (strings, lists, arrays), powerful wxDateTime class for date manipulations,
@@ -47,12 +49,14 @@ Description: wxBase library (runtime) - non-GUI support classes of wxWidgets too
  classes in libwx_gtk3.2 for use in console apps and daemons.  You do not need
  this package to build or use wxWidgets GUI apps.
 
-Package: libwxgtk3.2-0
+Package: libwxgtk3.2-1
 Architecture: any
 Pre-Depends: ${misc:Pre-Depends},
 Depends: ${misc:Depends},
          ${shlibs:Depends},
 Multi-Arch: same
+Breaks: libwxgtk3.2-0
+Replaces: libwxgtk3.2-0
 Description: wxWidgets Cross-platform C++ GUI toolkit (GTK 3 runtime)
  wxWidgets (formerly known as wxWindows) is a class library for C++ providing
  GUI components and other facilities on several popular platforms (and some
@@ -66,8 +70,8 @@ Package: libwxgtk3.2-dev
 Architecture: any
 Section: libdevel
 Depends: libgl1-mesa-dev | libgl-dev,
-         libwxbase3.2-0 (= ${binary:Version}),
-         libwxgtk3.2-0 (= ${binary:Version}),
+         libwxbase3.2-1 (= ${binary:Version}),
+         libwxgtk3.2-1 (= ${binary:Version}),
          wx-common,
          wx3.2-headers (= ${source:Version}),
          xlibmesa-glu-dev | libglu-dev,
@@ -86,12 +90,14 @@ Description: wxWidgets Cross-platform C++ GUI toolkit (GTK 3 development)
  .
  This package also provides the wx-config script.
 
-Package: libwxgtk-media3.2-0
+Package: libwxgtk-media3.2-1
 Architecture: any
 Pre-Depends: ${misc:Pre-Depends},
 Depends: ${misc:Depends},
          ${shlibs:Depends},
 Multi-Arch: same
+Breaks: libwxgtk-media3.2-0
+Replaces: libwxgtk-media3.2-0
 Description: wxWidgets Cross-platform C++ GUI toolkit (GTK 3 media library runtime)
  wxWidgets (formerly known as wxWindows) is a class library for C++ providing
  GUI components and other facilities on several popular platforms (and some
@@ -103,7 +109,7 @@ Description: wxWidgets Cross-platform C++ GUI toolkit (GTK 3 media library runti
 Package: libwxgtk-media3.2-dev
 Architecture: any
 Section: libdevel
-Depends: libwxgtk-media3.2-0 (= ${binary:Version}),
+Depends: libwxgtk-media3.2-1 (= ${binary:Version}),
          libwxgtk3.2-dev (= ${binary:Version}),
          wx-common,
          wx3.2-headers (= ${source:Version}),
@@ -119,12 +125,14 @@ Description: wxWidgets Cross-platform C++ GUI toolkit (GTK 3 media library devel
  This package provides files needed to compile wxWidgets programs using the
  wxMediaCtrl class.
 
-Package: libwxgtk-webview3.2-0
+Package: libwxgtk-webview3.2-1
 Architecture: any
 Pre-Depends: ${misc:Pre-Depends},
 Depends: ${misc:Depends},
          ${shlibs:Depends},
 Multi-Arch: same
+Breaks: libwxgtk-webview3.2-0
+Replaces: libwxgtk-webview3.2-0
 Description: wxWidgets Cross-platform C++ GUI toolkit (GTK 3 webview library runtime)
  wxWidgets (formerly known as wxWindows) is a class library for C++ providing
  GUI components and other facilities on several popular platforms (and some
@@ -136,7 +144,7 @@ Description: wxWidgets Cross-platform C++ GUI toolkit (GTK 3 webview library run
 Package: libwxgtk-webview3.2-dev
 Architecture: any
 Section: libdevel
-Depends: libwxgtk-webview3.2-0 (= ${binary:Version}),
+Depends: libwxgtk-webview3.2-1 (= ${binary:Version}),
          libwxgtk3.2-dev (= ${binary:Version}),
          wx-common,
          wx3.2-headers (= ${source:Version}),

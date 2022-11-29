@@ -1,9 +1,13 @@
 wxwidgets3.2 (3.2.1+dfsg-2) UNRELEASED; urgency=medium
 
+  [ Debian Janitor ]
   * Remove constraints unnecessary since buster (oldstable):
     + Build-Depends: Drop versioned constraint on dpkg-dev and g++.
 
- -- Debian Janitor <janitor@jelmer.uk>  Thu, 15 Sep 2022 15:38:58 -0000
+  [ Scott Talbert ]
+  * Rebuild with wxGLCanvas using GLX (changes ABI) (Closes: #1024147)
+
+ -- Scott Talbert <swt@techie.net>  Mon, 28 Nov 2022 19:31:55 -0500
 
 wxwidgets3.2 (3.2.1+dfsg-1) unstable; urgency=medium
 
