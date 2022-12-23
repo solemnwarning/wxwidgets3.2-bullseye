@@ -1,4 +1,4 @@
-wxwidgets3.2 (3.2.1+dfsg-2) UNRELEASED; urgency=medium
+wxwidgets3.2 (3.2.1+dfsg-2) experimental; urgency=medium
 
   [ Debian Janitor ]
   * Remove constraints unnecessary since buster (oldstable):
@@ -9,7 +9,7 @@ wxwidgets3.2 (3.2.1+dfsg-2) UNRELEASED; urgency=medium
   * Reintroduce patch to force X11 when wxGLCanvas is used
   * Move gl library to its own binary package
 
- -- Scott Talbert <swt@techie.net>  Mon, 28 Nov 2022 19:31:55 -0500
+ -- Scott Talbert <swt@techie.net>  Fri, 23 Dec 2022 11:37:52 -0500
 
 wxwidgets3.2 (3.2.1+dfsg-1) unstable; urgency=medium
 
