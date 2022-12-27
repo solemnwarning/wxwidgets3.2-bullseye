@@ -1,3 +1,9 @@
+wxwidgets3.2 (3.2.1+dfsg-3) unstable; urgency=medium
+
+  * Upload to unstable
+
+ -- Scott Talbert <swt@techie.net>  Tue, 27 Dec 2022 10:20:52 -0500
+
 wxwidgets3.2 (3.2.1+dfsg-2) experimental; urgency=medium
 
   [ Debian Janitor ]
