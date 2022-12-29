@@ -2,6 +2,7 @@ wxwidgets3.2 (3.2.1+dfsg-4) UNRELEASED; urgency=medium
 
   * Fix compilation when using matrix.h (Closes: #1027015)
   * Fix reproducibility issue with usrmerged vs non-usrmerged
+  * Update Standards-Version to 4.6.2 (no changes needed)
 
  -- Scott Talbert <swt@techie.net>  Thu, 29 Dec 2022 11:18:08 -0500
 

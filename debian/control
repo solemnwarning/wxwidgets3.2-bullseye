@@ -21,7 +21,7 @@ Build-Depends: debhelper-compat (= 13),
 Maintainer: wxWidgets Maintainers <team+wx@tracker.debian.org>
 Uploaders: Olly Betts <olly@survex.com>,
            Scott Talbert <swt@techie.net>,
-Standards-Version: 4.6.1
+Standards-Version: 4.6.2
 Vcs-Git: https://salsa.debian.org/freewx-team/wxwidgets3.2.git
 Vcs-Browser: https://salsa.debian.org/freewx-team/wxwidgets3.2
 Homepage: https://www.wxwidgets.org/
