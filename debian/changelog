@@ -5,6 +5,7 @@ wxwidgets3.2 (3.2.1+dfsg-4) UNRELEASED; urgency=medium
   * Update Standards-Version to 4.6.2 (no changes needed)
   * Enable hardening
   * Remove obsolete Build-Depends/Depends
+  * d/watch: Switch to GitHub API since releases broken w/ uscan
 
  -- Scott Talbert <swt@techie.net>  Thu, 29 Dec 2022 11:18:08 -0500
 
