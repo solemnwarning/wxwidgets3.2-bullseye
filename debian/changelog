@@ -1,3 +1,9 @@
+wxwidgets3.2 (3.2.1+dfsg-5) UNRELEASED; urgency=medium
+
+  * d/watch: fix download URL when using GitHub API
+
+ -- Scott Talbert <swt@techie.net>  Sat, 11 Feb 2023 12:48:51 -0500
+
 wxwidgets3.2 (3.2.1+dfsg-4) unstable; urgency=medium
 
   * Fix compilation when using matrix.h (Closes: #1027015)
