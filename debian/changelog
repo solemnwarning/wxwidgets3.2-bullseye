@@ -1,10 +1,10 @@
-wxwidgets3.2 (3.2.2+dfsg-1) UNRELEASED; urgency=medium
+wxwidgets3.2 (3.2.2+dfsg-1) unstable; urgency=medium
 
   * d/watch: fix download URL when using GitHub API
   * Update to new upstream release 3.2.2
   * Add Breaks/Replaces to libwxgtk-gl3.2-1 (Closes: #1028427)
 
- -- Scott Talbert <swt@techie.net>  Sat, 11 Feb 2023 12:48:51 -0500
+ -- Scott Talbert <swt@techie.net>  Sat, 11 Feb 2023 13:15:16 -0500
 
 wxwidgets3.2 (3.2.1+dfsg-4) unstable; urgency=medium
 
