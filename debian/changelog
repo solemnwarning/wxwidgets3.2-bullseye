@@ -1,6 +1,7 @@
 wxwidgets3.2 (3.2.2+dfsg-3) UNRELEASED; urgency=medium
 
   * Enable build-time unit tests
+  * Fix building examples (Closes: #1040688)
 
  -- Scott Talbert <swt@techie.net>  Mon, 31 Jul 2023 19:18:11 -0400
 
