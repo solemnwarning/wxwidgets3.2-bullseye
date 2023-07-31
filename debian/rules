@@ -2,6 +2,23 @@
 
 export DEB_BUILD_MAINT_OPTIONS = hardening=+all
 
+include /usr/share/dpkg/buildopts.mk
+
+TEST_FILTER = ~[.]
+TEST_GUI_FILTER = ~[.]
+ifneq (,$(filter $(DEB_HOST_ARCH), alpha mips64el riscv64 s390x))
+TEST_FILTER += ~[special-file]
+endif
+ifneq (,$(filter $(DEB_HOST_ARCH), hppa mips64el ppc64 s390x sparc64 x32))
+TEST_GUI_FILTER += ~WebView
+endif
+ifneq (,$(filter $(DEB_HOST_ARCH), i386))
+TEST_GUI_FILTER += ~wxImage::ChangeColours
+endif
+ifneq (,$(filter $(DEB_HOST_ARCH), mips64el sparc64))
+TEST_GUI_FILTER += ~wxImage::Paste
+endif
+
 %:
 	dh $@
 
@@ -65,3 +82,9 @@ override_dh_installexamples-indep:
 	# We end up with some empty directories which only had OS X build stuff
 	# in, at least in 3.0.2.
 	find debian/wx3.2-examples -type d -empty -delete
+
+override_dh_auto_test: HOME=$(CURDIR)/debian/.debhelper/generated/_source/home
+override_dh_auto_test:
+	make -j$(DEB_BUILD_OPTION_PARALLEL) -C tests
+	cd tests && ./test $(TEST_FILTER)
+	cd tests && wxUSE_XVFB=1 xvfb-run -a ./test_gui $(TEST_GUI_FILTER)
