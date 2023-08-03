@@ -241,7 +241,8 @@ Package: wx3.2-doc
 Architecture: all
 Multi-Arch: foreign
 Section: doc
-Depends: ${misc:Depends},
+Depends: doxygen-awesome-css,
+         ${misc:Depends},
 Suggests: doc-base,
           www-browser,
 Description: wxWidgets Cross-platform C++ GUI toolkit (documentation)
