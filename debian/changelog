@@ -1,11 +1,11 @@
-wxwidgets3.2 (3.2.2+dfsg-3) UNRELEASED; urgency=medium
+wxwidgets3.2 (3.2.2+dfsg-3) unstable; urgency=medium
 
   * Enable build-time unit tests
   * Fix building examples (Closes: #1040688)
   * Add autopkgtests (building samples for now)
   * Unbundle doxygen-awesome-css (Closes: #1021508)
 
- -- Scott Talbert <swt@techie.net>  Mon, 31 Jul 2023 19:18:11 -0400
+ -- Scott Talbert <swt@techie.net>  Thu, 03 Aug 2023 20:31:45 -0400
 
 wxwidgets3.2 (3.2.2+dfsg-2) unstable; urgency=medium
 
