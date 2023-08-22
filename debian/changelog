@@ -1,6 +1,7 @@
 wxwidgets3.2 (3.2.2+dfsg-4) UNRELEASED; urgency=medium
 
   * Skip more tests on specific arches (Closes: #1050238)
+  * Clean docs and tests files after build (Closes: #1048120)
 
  -- Scott Talbert <swt@techie.net>  Fri, 04 Aug 2023 09:09:06 -0400
 
