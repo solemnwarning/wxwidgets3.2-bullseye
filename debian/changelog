@@ -1,9 +1,9 @@
-wxwidgets3.2 (3.2.2+dfsg-4) UNRELEASED; urgency=medium
+wxwidgets3.2 (3.2.2+dfsg-4) unstable; urgency=medium
 
   * Skip more tests on specific arches (Closes: #1050238)
   * Clean docs and tests files after build (Closes: #1048120)
 
- -- Scott Talbert <swt@techie.net>  Fri, 04 Aug 2023 09:09:06 -0400
+ -- Scott Talbert <swt@techie.net>  Wed, 23 Aug 2023 21:54:33 -0400
 
 wxwidgets3.2 (3.2.2+dfsg-3) unstable; urgency=medium
 
