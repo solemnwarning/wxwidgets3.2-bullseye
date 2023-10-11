@@ -1,6 +1,7 @@
 wxwidgets3.2 (3.2.3+dfsg-1) UNRELEASED; urgency=medium
 
   * Update to new upstream release 3.2.3
+  * Switch to build with libwebkit2gtk-4.1-dev (libsoup3)
 
  -- Scott Talbert <swt@techie.net>  Wed, 11 Oct 2023 19:38:20 -0400
 
