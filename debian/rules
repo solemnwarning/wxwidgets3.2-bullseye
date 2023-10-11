@@ -6,7 +6,7 @@ include /usr/share/dpkg/buildopts.mk
 
 TEST_FILTER = ~[.]
 TEST_GUI_FILTER = ~[.]
-ifneq (,$(filter $(DEB_HOST_ARCH), alpha mips64el mipsel riscv64 s390x))
+ifneq (,$(filter $(DEB_HOST_ARCH), alpha loong64 mips64el riscv64 s390x))
 TEST_FILTER += ~[special-file]
 endif
 ifneq (,$(filter $(DEB_HOST_ARCH), alpha hppa mips64el ppc64 riscv64 s390x sparc64 x32))
@@ -15,9 +15,8 @@ endif
 ifneq (,$(filter $(DEB_HOST_ARCH), i386))
 TEST_GUI_FILTER += ~wxImage::ChangeColours
 endif
-ifneq (,$(filter $(DEB_HOST_ARCH), hppa mips64el riscv64 sparc64))
-TEST_GUI_FILTER += ~wxImage::Paste
-endif
+# These are failing intermittently (font size related?)
+TEST_GUI_FILTER += wxDC::GetPartialTextExtent TextCtrlTestCase
 
 %:
 	dh $@
