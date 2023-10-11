@@ -1,3 +1,9 @@
+wxwidgets3.2 (3.2.3+dfsg-1) UNRELEASED; urgency=medium
+
+  * Update to new upstream release 3.2.3
+
+ -- Scott Talbert <swt@techie.net>  Wed, 11 Oct 2023 19:38:20 -0400
+
 wxwidgets3.2 (3.2.2+dfsg-4) unstable; urgency=medium
 
   * Skip more tests on specific arches (Closes: #1050238)
