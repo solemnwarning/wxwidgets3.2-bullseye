@@ -3,8 +3,10 @@ Section: libs
 Priority: optional
 Build-Depends-Indep: doxygen,
                      graphviz,
-Build-Depends: debhelper-compat (= 13),
+Build-Depends: ca-certificates <!nocheck>,
+               debhelper-compat (= 13),
                gettext,
+               libcurl4-openssl-dev,
                libexpat1-dev,
                libgl-dev,
                libglu1-mesa-dev,
