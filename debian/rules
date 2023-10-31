@@ -16,7 +16,7 @@ ifneq (,$(filter $(DEB_HOST_ARCH), i386))
 TEST_GUI_FILTER += ~wxImage::ChangeColours
 endif
 # These are failing intermittently (font size related?)
-TEST_GUI_FILTER += wxDC::GetPartialTextExtent TextCtrlTestCase
+TEST_GUI_FILTER += ~wxDC::GetPartialTextExtent ~TextCtrlTestCase
 
 %:
 	dh $@
@@ -85,7 +85,7 @@ override_dh_installexamples-indep:
 override_dh_auto_test: HOME=$(CURDIR)/debian/.debhelper/generated/_source/home
 override_dh_auto_test:
 	make -j$(DEB_BUILD_OPTION_PARALLEL) -C tests
-	cd tests && python3 -m httpbin.core & export HTTPBIN_PID=$$!; RC=0; WX_TEST_WEBREQUEST_URL="http://localhost:5000" ./test $(TEST_FILTER) || RC=1; kill -9 $${HTTPBIN_PID}; exit $$RC
+	python3 -m httpbin.core & export HTTPBIN_PID=$$!; RC=0; cd tests && WX_TEST_WEBREQUEST_URL="http://localhost:5000" ./test $(TEST_FILTER) || RC=1; kill -9 $${HTTPBIN_PID}; exit $$RC
 	cd tests && wxUSE_XVFB=1 xvfb-run -a ./test_gui $(TEST_GUI_FILTER)
 
 override_dh_auto_clean:
