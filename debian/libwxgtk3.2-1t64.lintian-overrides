@@ -1,0 +1,3 @@
+libwxgtk3.2-1t64: package-name-doesnt-match-sonames
+libwxgtk3.2-1t64: shared-library-lacks-prerequisites
+libwxgtk3.2-1t64: package-name-doesnt-match-sonames libwxgtk3.2-1

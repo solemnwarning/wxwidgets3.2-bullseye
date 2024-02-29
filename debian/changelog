@@ -1,3 +1,10 @@
+wxwidgets3.2 (3.2.4+dfsg-3.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Rename libraries for 64-bit time_t transition.  Closes: #1063244
+
+ -- Steve Langasek <vorlon@debian.org>  Thu, 29 Feb 2024 06:04:15 +0000
+
 wxwidgets3.2 (3.2.4+dfsg-3) unstable; urgency=medium
 
   * Fix FTBFS w/ WebKitGTK 2.43 (Closes: #1060835)
