@@ -1,3 +1,9 @@
+wxwidgets3.2 (3.2.4+dfsg-4) UNRELEASED; urgency=medium
+
+  * Remove unmaintained shlibs file (Closes: #1060711)
+
+ -- Scott Talbert <swt@techie.net>  Tue, 19 Mar 2024 22:43:33 -0400
+
 wxwidgets3.2 (3.2.4+dfsg-3.1) unstable; urgency=medium
 
   * Non-maintainer upload.
