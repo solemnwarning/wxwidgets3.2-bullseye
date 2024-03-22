@@ -2,7 +2,7 @@ Description: Force X11 if wx GL library is loaded
 Author: Olly Betts <olly@survex.com>
 Bug: https://trac.wxwidgets.org/ticket/17702
 Bug-Debian: https://bugs.debian.org/900678
-Forwarded: no
+Forwarded: not-needed
 Last-Update: 2022-11-28
 
 --- a/src/gtk/glcanvas.cpp
