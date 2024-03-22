@@ -2,6 +2,7 @@ wxwidgets3.2 (3.2.4+dfsg-4) UNRELEASED; urgency=medium
 
   * Remove unmaintained shlibs file (Closes: #1060711)
   * Fix lintian overrides after t64 changes
+  * Add some more lintian overrides
 
  -- Scott Talbert <swt@techie.net>  Tue, 19 Mar 2024 22:43:33 -0400
 
