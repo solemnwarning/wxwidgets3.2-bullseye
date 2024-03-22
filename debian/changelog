@@ -1,11 +1,11 @@
-wxwidgets3.2 (3.2.4+dfsg-4) UNRELEASED; urgency=medium
+wxwidgets3.2 (3.2.4+dfsg-4) unstable; urgency=medium
 
   * Remove unmaintained shlibs file (Closes: #1060711)
   * Fix lintian overrides after t64 changes
   * Add some more lintian overrides
   * Mark patches as not needing forwarding
 
- -- Scott Talbert <swt@techie.net>  Tue, 19 Mar 2024 22:43:33 -0400
+ -- Scott Talbert <swt@techie.net>  Thu, 21 Mar 2024 22:35:57 -0400
 
 wxwidgets3.2 (3.2.4+dfsg-3.1) unstable; urgency=medium
 
