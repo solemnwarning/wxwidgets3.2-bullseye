@@ -1,3 +1,9 @@
+wxwidgets3.2 (3.2.4+dfsg-5) unstable; urgency=medium
+
+  * Skip WebView tests on loong64 (Closes: #1066962)
+
+ -- Scott Talbert <swt@techie.net>  Tue, 26 Mar 2024 20:38:08 -0400
+
 wxwidgets3.2 (3.2.4+dfsg-4) unstable; urgency=medium
 
   * Remove unmaintained shlibs file (Closes: #1060711)
