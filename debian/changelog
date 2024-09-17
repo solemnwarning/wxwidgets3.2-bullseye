@@ -1,6 +1,7 @@
 wxwidgets3.2 (3.2.6+dfsg-2) UNRELEASED; urgency=medium
 
   * Exclude hppa from special-file tests
+  * Exclude more arches from httpbin tests
 
  -- Scott Talbert <swt@techie.net>  Tue, 17 Sep 2024 17:55:31 -0400
 

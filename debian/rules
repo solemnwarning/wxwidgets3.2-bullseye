@@ -86,7 +86,7 @@ override_dh_installexamples-indep:
 override_dh_auto_test: HOME=$(CURDIR)/debian/.debhelper/generated/_source/home
 override_dh_auto_test:
 	make -j$(DEB_BUILD_OPTION_PARALLEL) -C tests
-ifneq (,$(filter $(DEB_HOST_ARCH), hppa))
+ifneq (,$(filter $(DEB_HOST_ARCH), hppa sh4 x32))
 	cd tests && WX_TEST_WEBREQUEST_URL=0 ./test $(TEST_FILTER)
 else
 	python3 -m httpbin.core & export HTTPBIN_PID=$$!; RC=0; cd tests && WX_TEST_WEBREQUEST_URL="http://localhost:5000" ./test $(TEST_FILTER) || RC=1; kill -9 $${HTTPBIN_PID}; exit $$RC
