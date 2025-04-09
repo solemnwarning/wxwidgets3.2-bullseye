@@ -1,6 +1,7 @@
 wxwidgets3.2 (3.2.7+dfsg-1) UNRELEASED; urgency=medium
 
   * Update to new upstream release 3.2.7
+  * Update Standards-Version to 4.7.2
 
  -- Scott Talbert <swt@techie.net>  Tue, 08 Apr 2025 20:01:11 -0400
 
