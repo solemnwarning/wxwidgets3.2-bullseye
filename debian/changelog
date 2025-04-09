@@ -1,3 +1,9 @@
+wxwidgets3.2 (3.2.7+dfsg-1) UNRELEASED; urgency=medium
+
+  * Update to new upstream release 3.2.7
+
+ -- Scott Talbert <swt@techie.net>  Tue, 08 Apr 2025 20:01:11 -0400
+
 wxwidgets3.2 (3.2.6+dfsg-2) unstable; urgency=medium
 
   * Exclude hppa from special-file tests
