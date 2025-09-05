@@ -1,0 +1,25 @@
+Author: Daniel Collins <solemnwarning@solemnwarning.net>
+Description: Disable the wxWebRequest digest auth tests.
+ The version of the Python module(s) used to implement the test
+ server in Bullseye doesn't seem to support digest auth - it only
+ worked when the test server was run on a remote Trixie box.
+Index: wxwidgets3.2/tests/net/webrequest.cpp
+===================================================================
+--- wxwidgets3.2.orig/tests/net/webrequest.cpp
++++ wxwidgets3.2/tests/net/webrequest.cpp
+@@ -430,6 +430,7 @@ TEST_CASE_METHOD(RequestFixture,
+     }
+ }
+ 
++#if 0
+ TEST_CASE_METHOD(RequestFixture,
+                  "WebRequest::Auth::Digest", "[net][webrequest][auth]")
+ {
+@@ -456,6 +457,7 @@ TEST_CASE_METHOD(RequestFixture,
+         CHECK( request.GetState() == wxWebRequest::State_Unauthorized );
+     }
+ }
++#endif
+ 
+ TEST_CASE_METHOD(RequestFixture,
+                  "WebRequest::Cancel", "[net][webrequest]")

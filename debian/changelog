@@ -1,3 +1,9 @@
+wxwidgets3.2 (3.2.8+dfsg-2~bullseye1) unstable; urgency=medium
+
+  * Backport to bullseye.
+
+ -- Daniel Collins <solemnwarning@solemnwarning.net>  Sat, 06 Sep 2025 01:26:14 +0100
+
 wxwidgets3.2 (3.2.8+dfsg-2) unstable; urgency=medium
 
   * Increase test timeout to 10 seconds (for slower arches) (Closes: #1104730)

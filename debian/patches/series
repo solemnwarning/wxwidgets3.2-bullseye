@@ -2,3 +2,4 @@ reproducible-build.patch
 warn-for-compiler-abi-mismatch.patch
 force-x11-for-wxgl.patch
 increase-test-timeout.patch
+disable-digest-auth-tests.patch
